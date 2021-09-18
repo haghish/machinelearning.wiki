@@ -1,4 +1,4 @@
-[Version: 0.0.2](https://github.com/haghish/machinelearning/tags) 
+[Version: 0.0.2](https://github.com/haghish/machinelearning/tags)  
 cite: [Haghish, E. F. (2021). rcall for all: machine-learning tutorials for Stata users and developers](https://github.com/haghish/machinelearning)
 
 missforest
