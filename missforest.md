@@ -1,5 +1,5 @@
 [Version: 0.0.2](https://github.com/haghish/machinelearning/tags)  
-cite: [Haghish, E. F. (2021). rcall for all: machine-learning tutorials for Stata users and developers](https://github.com/haghish/machinelearning)
+cite: [Haghish, E. F. (in preparation). Integrating R machine learning algorithms in Stata using rcall 3.0: a tutorial for Stata users and developers
 
 missforest
 ==========
