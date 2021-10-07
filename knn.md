@@ -59,8 +59,8 @@ dependencies within Stata
 Example
 -------
 
-Here is an example of doing missing data imputation with the _variablewise_ option,
-which provides the OOB error estimation for each imputed variable:
+Here is an example of doing missing data imputation with __knn__. The imputed
+dataset will be loaded in Stata automatically.
 
 _example 1_
 
@@ -69,7 +69,7 @@ _example 1_
 
 _example 2_ 
 
-            . qui sysuse auto, clear
+                    . qui sysuse auto, clear
             . qui replace foreign = . in 1
             . qui replace foreign = . in 15
             . qui replace length = . in 68
