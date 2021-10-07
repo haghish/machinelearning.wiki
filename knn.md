@@ -69,7 +69,7 @@ _example 1_
 
 _example 2_ 
 
-                    . qui sysuse auto, clear
+            . qui sysuse auto, clear
             . qui replace foreign = . in 1
             . qui replace foreign = . in 15
             . qui replace length = . in 68
